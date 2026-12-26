@@ -1,0 +1,6 @@
+{
+  "name": "OmniDesk AI",
+  "description": "One Workspace. Multiple Minds. Unlimited Possibilities. Multi-model AI workspace with side-by-side comparison, AI Council synthesis, document intelligence, projects, and collaborative rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+coverage/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Firebase private credentials
+*-service-account.json
+service-account.json
+firebase-adminsdk*.json
+
+# Logs and system files
+*.log
+.DS_Store
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+npm-cache/
