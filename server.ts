@@ -54,7 +54,7 @@ import { COUNCIL_AGENTS, getModelById, MODEL_CATALOG } from './src/lib/models.ts
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const app = express();
 app.set('trust proxy', 1);
 app.use(express.json({ limit: '10mb' }));
